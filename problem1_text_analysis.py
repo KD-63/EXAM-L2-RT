@@ -1,36 +1,36 @@
-# phrase = input("entrer une phrase")
-# print(phrase.casefold())
-# mot= phrase.split()
-# print("",mot)
+phrase = input("entrer une phrase")
+print(phrase.casefold())
+mot= phrase.split()
+print("",mot)
 
-# nombremot = len(mot)
-# print("le nombre total de mot est ", nombremot)
-# maximum = mot[0]
+nombremot = len(mot)
+print("le nombre total de mot est ", nombremot)
+maximum = mot[0]
 
-# for m in mot:
-#     if len(m) > len(maximum):
-#         maximum=m
+for m in mot:
+    if len(m) > len(maximum):
+        maximum=m
 
-# print("le mot le plus long est : ", maximum)       
+print("le mot le plus long est : ", maximum)       
 
-# voyelle = "aeiouy"
-# nombredevoyelle = 0
-# for A in phrase:
-#     if A in voyelle:
-#         nombredevoyelle +=1
+voyelle = "aeiouy"
+nombredevoyelle = 0
+for A in phrase:
+    if A in voyelle:
+        nombredevoyelle +=1
 
-# nouv_mot = []
+nouv_mot = []
 
-# for m in mot:
-#     if len(m) % 2 == 0:
-#         nouv_mot.append(m.upper())
-#     else:
-#         nouv_mot.append(m)
+for m in mot:
+    if len(m) % 2 == 0:
+        nouv_mot.append(m.upper())
+    else:
+        nouv_mot.append(m)
 
-# nouvelle_phrase = " ".join(nouv_mot)    
-# print("la nouvelle phrase est :", nouvelle_phrase)       
+nouvelle_phrase = " ".join(nouv_mot)    
+print("la nouvelle phrase est :", nouvelle_phrase)       
 
-#    PROBLEME2
+# ----------------   PROBLEME2---------------------
 
 students = [
     ("Ali", 12),
